@@ -1,0 +1,19 @@
+{
+  "name": "fastify-learning",
+  "module": "server.js",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "nodemon --env-file=.env server.js"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@fastify/mongodb": "^9.0.2",
+    "fastify": "^5.5.0"
+  }
+}
